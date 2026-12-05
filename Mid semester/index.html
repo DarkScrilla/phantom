@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Small-Batch Home &amp; Appliance  — Fully Active Functional Appliance</title>
+  <meta name="description" content="Thoughtfully made homeware for the 
+kitchen, living room, bath and garden.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo"> Small-Batch Home <span>&amp;</span> Appliance</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Fully Active Functional Appliance</p>
+           <h1>Timeless warmth for everyday living.</h1>
+          <p class="lead">Curated for the intentional home. We source high-quality, functional pieces made from
+             honest materials-designed to bring warmth to your space and stand the test of time. </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn">Shop the collection</a>
+            <a href="#featured" class="btn btn-ghost">See bestsellers</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="blob b1" class="yeah"  ><img src="images/picK.jpeg"></div>
+          <div class="blob b2" class="yeah" ><img src="images/picI.jpeg "></div>
+          <div class="blob b3" class="yeah" ><img src=" images/picJ.jpeg"></div>
+        </div>
+      </div>
+    </section>
+    <section class="perks">
+      <div class="container perks-grid">
+        <div><strong>Free shipping</strong><span>On orders over $75</span>
+</div>
+        <div><strong>30-day returns</strong><span>No questions asked</span>
+</div>
+        <div><strong>Made to last</strong><span>Natural, durable 
+materials</span></div>
+      </div>
+    </section>
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bestsellers</h2>
+          <a href="shop.html" class="link">View all →</a>
+        </div>
+        <div class="grid" id="featured-grid"></div>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Shop by room</h2>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+        </div>
+</section>
+    <section class="section" id="about">
+        <div class="container about">
+        <h2>About us</h2>
+        <p>Ember &amp; Oak started in a small workshop with one idea: the 
+        things you use every day should feel good in your hands. We work with 
+        independent makers to bring you homeware that's honest, useful and built to 
+        last.</p>
+        </div>
+    </section>
+</main>
+    <footer class="site-footer">
+        <div class="container">
+        <p>&copy; <span id="year"></span>>Shop — Small-Batch Home &amp; Appliance. All rights reserved.
+        </p>
+        </div>
+    </footer>
+    
+    <!-- Cart drawer -->
+    <div class="overlay" data-cart-close></div>
+        <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping 
+        cart">
+        <div class="cart-head">
+        <h2>Your cart</h2>
+        <button class="icon-btn" data-cart-close aria-label="Close 
+        cart">✕</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+        <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+        <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+    </aside>
+<!-- Step 7: the cart drawer goes here -->
+<!-- Step 5: the script tags go here -->
+
+<script src=" js/products.js"> </script>
+<script src="js/cart.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
